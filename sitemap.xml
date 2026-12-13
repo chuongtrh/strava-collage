@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://chuongtrh.github.io/strava_collage/</loc>
+    <loc>https://chuongtrh.github.io/strava-collage/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://chuongtrh.github.io/strava_collage/guides/transparent-strava-png.html</loc>
+    <loc>https://chuongtrh.github.io/strava-collage/guides/transparent-strava-png.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://chuongtrh.github.io/strava_collage/guides/animated-strava-route-gif.html</loc>
+    <loc>https://chuongtrh.github.io/strava-collage/guides/animated-strava-route-gif.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://chuongtrh.github.io/strava_collage/guides/monthly-strava-collage.html</loc>
+    <loc>https://chuongtrh.github.io/strava-collage/guides/monthly-strava-collage.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
