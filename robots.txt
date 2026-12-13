@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chuongtrh.github.io/strava_collage/sitemap.xml
