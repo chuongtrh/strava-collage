@@ -164,6 +164,45 @@ a:hover {
   color: var(--muted);
 }
 
+.hero-preview {
+  margin-top: 40px;
+}
+
+.hero-preview img {
+  width: 100%;
+  max-width: 920px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  display: block;
+  margin: 0 auto;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.gallery-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.gallery-item figcaption {
+  padding: 14px 18px;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
 .section {
   padding: 64px 0;
   border-top: 1px solid var(--border);
